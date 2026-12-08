@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-06T23:47:55.533174-03:00",
-  "last_update": "06/12/2026 23:47:55",
+  "timestamp": "2026-12-08T04:14:02.980995-03:00",
+  "last_update": "08/12/2026 04:14:02",
   "data": {
     "dollar": {
-      "value": 5.6928,
-      "date": "04/12/2026",
-      "change": 1.55
+      "value": 5.67,
+      "date": "07/12/2026",
+      "change": -0.4
     },
     "selic": {
       "value": 13.75,
@@ -18,19 +18,19 @@
       "change": 0.05
     },
     "ibovespa": {
-      "value": 170380,
-      "change": -0.19,
+      "value": 168897,
+      "change": -0.81,
       "currency": "BRL"
     },
     "bitcoin": {
-      "value": 267721,
-      "change": 7.31,
+      "value": 269876,
+      "change": -1.81,
       "currency": "BRL"
     },
     "euro": {
-      "value": 6.1728,
-      "date": "04/12/2026",
-      "change": 1.7
+      "value": 6.1617,
+      "date": "07/12/2026",
+      "change": -0.18
     }
   }
 }
