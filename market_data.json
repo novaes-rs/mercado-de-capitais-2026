@@ -1,36 +1,36 @@
 {
-  "timestamp": "2026-12-11T08:03:47.798826-03:00",
-  "last_update": "11/12/2026 08:03:47",
+  "timestamp": "2026-12-12T08:23:59.291790-03:00",
+  "last_update": "12/12/2026 08:23:59",
   "data": {
     "dollar": {
-      "value": 5.7338,
-      "date": "10/12/2026",
-      "change": 0.86
+      "value": 5.2,
+      "date": "12/12/2026",
+      "change": 0.0
     },
     "selic": {
-      "value": 13.75,
-      "date": "27/01/2027",
+      "value": 15.0,
+      "date": "12/12/2026",
       "change": 0.0
     },
     "ipca": {
-      "value": 4.63,
-      "date": "01/10/2026",
-      "change": 0.05
+      "value": 3.81,
+      "date": "12/12/2026",
+      "change": 0.0
     },
     "ibovespa": {
-      "value": 165764,
-      "change": -1.4,
+      "value": 165244,
+      "change": -0.19,
       "currency": "BRL"
     },
     "bitcoin": {
-      "value": 270306,
-      "change": -0.65,
+      "value": 274288,
+      "change": 1.3,
       "currency": "BRL"
     },
     "euro": {
-      "value": 6.1834,
-      "date": "10/12/2026",
-      "change": -0.05
+      "value": 5.9,
+      "date": "12/12/2026",
+      "change": 0.0
     }
   }
 }
