@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-13T06:14:31.558184-03:00",
-  "last_update": "13/12/2026 06:14:31",
+  "timestamp": "2026-12-14T06:38:21.574865-03:00",
+  "last_update": "14/12/2026 06:38:21",
   "data": {
     "dollar": {
       "value": 5.7401,
@@ -13,9 +13,9 @@
       "change": 0.0
     },
     "ipca": {
-      "value": 4.82,
-      "date": "01/11/2026",
-      "change": 0.19
+      "value": 3.81,
+      "date": "14/12/2026",
+      "change": 0.0
     },
     "ibovespa": {
       "value": 165244,
@@ -23,14 +23,14 @@
       "currency": "BRL"
     },
     "bitcoin": {
-      "value": 277032,
-      "change": 0.91,
+      "value": 269465,
+      "change": -2.78,
       "currency": "BRL"
     },
     "euro": {
-      "value": 6.1919,
-      "date": "11/12/2026",
-      "change": 0.14
+      "value": 5.9,
+      "date": "14/12/2026",
+      "change": 0.0
     }
   }
 }
