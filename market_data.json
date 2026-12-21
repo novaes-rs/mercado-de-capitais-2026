@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-19T20:57:57.841943-03:00",
-  "last_update": "19/12/2026 20:57:57",
+  "timestamp": "2026-12-20T21:38:23.442017-03:00",
+  "last_update": "20/12/2026 21:38:23",
   "data": {
     "dollar": {
       "value": 5.6801,
@@ -23,8 +23,8 @@
       "currency": "BRL"
     },
     "bitcoin": {
-      "value": 267220,
-      "change": 2.87,
+      "value": 262053,
+      "change": -1.61,
       "currency": "BRL"
     },
     "euro": {
